@@ -7,48 +7,48 @@
 ##
 ## Get latest from https://github.com/github/gitignore/blob/main/Dotnet.gitignore
 
-# Build results
-[Dd]ebug/
-[Dd]ebugPublic/
-[Rr]elease/
-[Rr]eleases/
-x64/
-x86/
-[Ww][Ii][Nn]32/
-[Aa][Rr][Mm]/
-[Aa][Rr][Mm]64/
-bld/
+# Build / output
 [Bb]in/
 [Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+**/publish/
+
+# Logs / temp
 [Ll]og/
 [Ll]ogs/
-
-# .NET Core
-project.lock.json
-project.fragment.lock.json
-artifacts/
-
-# ASP.NET Scaffolding
-ScaffoldingReadMe.txt
-
-# NuGet Packages
-*.nupkg
-# NuGet Symbol Packages
-*.snupkg
-
-# Others
+*.log
+*.tmp
 ~$*
 *~
-CodeCoverage/
 
-# MSBuild Binary and Structured Log
+# Test / coverage
+TestResults/
+CodeCoverage/
+coverage/
+*.trx
+*.coverage
+*.coveragexml
 *.binlog
 
-# MSTest test Results
-[Tt]est[Rr]esult*/
-[Bb]uild[Ll]og.*
+# Packages / artifacts
+*.nupkg
+*.snupkg
+artifacts/
 
-# NUnit
-*.VisualState.xml
-TestResult.xml
-nunit-*.xml
+# Generated zips (tool output)
+*.zip
+
+# IDE / tooling
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# OS junk
+Thumbs.db
+Desktop.ini
+.DS_Store
